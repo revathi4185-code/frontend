@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Manipulation - Student</title>
+</head>
+<body>
+    
+
+
+    <h1 id="heading">Student Details</h1>
+    <button onclick="changeHeading()">Change Heading</button>
+
+    <hr>
+
+    <p class="info">Name: Revathi</p>
+    <p class="info">Course: B.Tech</p>
+    <p class="info">Branch: CSE</p>
+    <button onclick="changeClass()">Change Class Elements</button>
+
+    <hr>
+
+    <h3>College Details</h3>
+    <h3>Teks Academy</h3>
+    <button onclick="changeTag()">Change Tag Elements</button>
+
+    <hr>
+
+    <p class="message">Welcome</p>
+    <button onclick="changeQuery()">Change Query</button>
+
+    <hr>
+
+    <p class="subject">JavaScript</p>
+    <p class="subject">Python</p>
+    <p class="subject">SQL</p>
+    <button onclick="changeAll()">Change All Subjects</button>
+
+    <script>
+
+        function changeHeading() {
+            let head = document.getElementById("heading");
+            head.innerText = "Welcome Revathi";
+            head.style.color = "red";
+        }
+
+        function changeClass() {
+            let data = document.getElementsByClassName("info");
+            data[0].innerText = "Name: Karthik";
+            data[1].style.color = "blue";
+            data[2].style.backgroundColor = "yellow";
+        }
+
+        function changeTag() {
+            let tags = document.getElementsByTagName("h3");
+            tags[0].innerText = "My College";
+            tags[1].style.color = "green";
+        }
+
+        function changeQuery() {
+            let q = document.querySelector(".message");
+            q.innerText = "Hello JavaScript";
+            q.style.color = "purple";
+        }
+
+        function changeAll() {
+            let subjects = document.querySelectorAll(".subject");
+
+            for (let i = 0; i < subjects.length; i++) {
+                subjects[i].style.color = "red";
+                subjects[i].innerText = "I am learning DOM";
+            }
+        }
+
+    </script>
+
+
+
+</body>
+</html>
