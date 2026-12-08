@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dom Manupulation</h1>
+    <h2 class="head" id="head1">Hello Learning JavaScript </h2>
+    <button onclick="changeText()">Click to change</button>
+
+    <p class="message">Hello</p>
+    <p class="message">welcome</p>
+    <p class="message">Java Script</p>
+
+    <button onclick="accesspara()">Click to change para element </button>
+
+    <h4>Teksacademy</h4>
+
+    <!-- <button onclick="head4()">click to change h4 element</button> -->
+    <script>
+        function changeText(){
+            let head1=document.getElementById("head1")
+            // console.log(head1)
+        head1.innerText="hello revathi"
+        head1.style.backgroundColor="red"    
+        }
+        function accessPara(){
+            let paras=document.getElementsByClassName("message")
+            // console.log(paras)
+            // console.log(paras[2])
+            paras[2].innerText="karthik"
+            paras[1].style.color="blue"
+        }
+        // let nums=[10,20,30,40,50,60]
+        // console.log(nums[3])
+        function head(){
+            let head4=document.getElementsByTagName("h4")
+            // console.log(head4)
+        }
+        function usingQuery(){
+            let q=document.querySelectorAll(".message")
+            console.log(q)
+        }
+    </script>
+    
+</body>
+</html>
