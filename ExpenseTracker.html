@@ -184,7 +184,7 @@
     let amountInput=document.getElementById("amount-input").value
     let transactionType=document.getElementsByClassName("tr-type")[0].value
 
-    console.log(transactionType[0].value)
+    // console.log(transactionType[0].value)
    let row= document.createElement("tr")
 
    let datecell=document.createElement("td")
@@ -212,7 +212,7 @@
    let totalIncome=document.getElementById("ti").innerText
    let totalExpense=document.getElementById("te").innerText
    let totalBalance=document.getElementById("tb").innerText
-   console.log(totalIncome,totalExpense,totalBalance)
+//    console.log(totalIncome,totalExpense,totalBalance)
    if(transactionType=="income"){
     if(totalBalance==0){
         document.getElementById("tb").innerText=parseInt(amountInput)
