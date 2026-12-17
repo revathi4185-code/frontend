@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JAVASCRIPT PRACTICE PROBLEMS</h1>
+    <script>
+// 1. What is the difference between == and ===?
+// let a = 30;
+// let b = "30";
+
+// console.log(a == b);
+// console.log(a === b);
+// 2. What is the output of typeof?
+// let a = 100;
+// console.log(typeof a);
+// Answer: number
+
+// 3. What is the output?
+// let a = "Hello";
+// console.log(typeof a);
+// Answer: string
+
+// 4. What is the output?
+// let a = true;
+// console.log(typeof a);
+// Answer: boolean
+
+// 5. What is the output of this program?
+// let a = 10;
+// let b = "20";
+
+// console.log(a + b);
+// Answer: 1020
+
+// 6. What is the output?
+// let a = 20;
+// let b = "5";
+
+// console.log(a - b);
+// Answer: 15
+
+
+// 7. What is the output?
+// let a = 10;
+// let b = 3;
+
+// console.log(a % b);
+// Answer: 1
+
+// Explanation: % returns the remainder.
+
+// 8. What is the output?
+// let a = 5;
+
+// console.log(a++);
+// console.log(a);
+// Answer:
+// 5
+// 6
+
+
+// 9. What is the output?
+// let a = 5;
+
+// console.log(++a);
+// Answer: 6
+
+
+
+// 10. What is the output?
+// console.log(10 > 5);
+// console.log(10 < 5);
+// Answer:
+// true
+// false
+// 11. What is the output?
+// console.log(10 != "10");
+// console.log(10 !== "10");
+// Answer:
+// false
+// true
+// 12. What is the output?
+// let a = 10;
+// let b = 20;
+
+// console.log(a + b * 2);
+// Answer: 50
+
+
+// 13. What is the output?
+// console.log(2 ** 4);
+// Answer: 16
+
+// 14. What is the output?
+// let a = 10;
+
+// a += 5;
+
+// console.log(a);
+// Answer: 15
+
+// 15. What is the output?
+// console.log(typeof null);
+// console.log(typeof undefined);
+// Answer:
+// object
+// undefined
+// Part 2: Conditional Statements (16–25)
+// 16. Write a program to check whether a number is even or odd.
+// let a = 10;
+
+// if (a % 2 == 0) {
+//     console.log("Even");
+// } else {
+//     console.log("Odd");
+// }
+// Answer: Even
+
+// 17. What is the output?
+// let a = 25;
+
+// if (a > 30) {
+//     console.log("Big");
+// } else {
+//     console.log("Small");
+// }
+// Answer: Small
+
+// 18. What is the output?
+// let a = 10;
+
+// if (a == "10") {
+//     console.log("Yes");
+// } else {
+//     console.log("No");
+// }
+// Answer: Yes
+
+// 19. What is the output?
+// let a = 10;
+
+// if (a === "10") {
+//     console.log("Yes");
+// } else {
+//     console.log("No");
+}
+// Answer: No
+
+// 20. Write a program to find the largest of two numbers.
+// let a = 20;
+// let b = 30;
+
+// if (a > b) {
+//     console.log(a);
+// } else {
+//     console.log(b);
+// }
+// Answer: 30
+
+// 21. What is the output?
+// let a = 0;
+
+// if (a) {
+//     console.log("True");
+// } else {
+//     console.log("False");
+// }
+// Answer: False
+
+// Explanation: Zero is a falsy value.
+
+// 22. What is the output?
+// let a = "";
+
+// if (a) {
+//     console.log("Hello");
+// } else {
+//     console.log("Bye");
+// }
+// Answer: Bye
+
+// 23. Write a program to check voting eligibility.
+// let age = 22;
+
+// if (age >= 18) {
+//     console.log("Eligible");
+// } else {
+//     console.log("Not Eligible");
+// }
+// Answer: Eligible
+
+// 24. What is the output?
+// let a = 10;
+// let b = 20;
+
+// if (a > 5 && b > 15) {
+//     console.log("Success");
+// } else {
+//     console.log("Failed");
+// }
+// Answer: Success
+
+// 25. What is the output?
+// let a = 10;
+// let b = 5;
+
+// if (a > 15 || b < 10) {
+//     console.log("Yes");
+// } else {
+//     console.log("No");
+// }
+// Answer: Yes
+// Part 3: Logical Operators (26–35)
+// 26. What is the output?
+// console.log(true && true);
+// Answer: true
+
+// 27. What is the output?
+// console.log(true && false);
+// Answer: false
+
+// 28. What is the output?
+// console.log(true || false);
+// Answer: true
+
+// 29. What is the output?
+// console.log(false || false);
+// Answer: false
+
+// 30. What is the output?
+// console.log(!true);
+// Answer: false
+
+// 31. What is the output?
+// console.log(5 && 10);
+// Answer: 10
+
+/
+// 32. What is the output?
+// console.log(0 || 100);
+// Answer: 100
+
+
+
+// 33. What is the output?
+// console.log(!0);
+// Answer: true
+
+// 34. What is the output?
+// let a = 15;
+
+// console.log(a > 10 && a < 20);
+// Answer: true
+
+// 35. What is the output?
+// let a = 5;
+
+// console.log(a > 10 || a == 5);
+// Answer: true
+// Part 4: Loops (36–43)
+// 36. What is the output?
+// for (let i = 0; i <= 5; i++) {
+//     console.log(i);
+// }
+// Answer:
+// 0
+// 1
+// 2
+// 3
+// 4
+// 5
+// 37. What is the output?
+// for (let i = 1; i <= 5; i++) {
+//     console.log(i * 2);
+// }
+// Answer:
+// 2
+// 4
+// 6
+// 8
+// 10
+// 38. Write a program to find the sum of numbers from 1 to 5.
+// let sum = 0;
+
+// for (let i = 1; i <= 5; i++) {
+//     sum = sum + i;
+// }
+
+// console.log(sum);
+// Answer: 15
+
+// 39. What is the output?
+// for (let i = 5; i >= 1; i--) {
+//     console.log(i);
+// }
+// Answer:
+// 5
+// 4
+// 3
+// 2
+// 1
+// 40. Write a program to print even numbers from 1 to 10.
+// for (let i = 1; i <= 10; i++) {
+//     if (i % 2 == 0) {
+//         console.log(i);
+//     }
+// }
+// Answer:
+// 2
+// 4
+// 6
+// 8
+// 10
+// 41. What is the output?
+// let count = 0;
+
+// for (let i = 1; i <= 10; i++) {
+//     if (i % 2 == 0) {
+//         count++;
+//     }
+// }
+
+// console.log(count);
+// Answer: 5
+
+// 42. What is the output?
+// let sum = 0;
+
+// for (let i = 1; i <= 3; i++) {
+//     sum = sum + i * 2;
+// }
+
+// console.log(sum);
+// Answer: 12
+
+
+// 43. What is the output?
+// for (let i = 0; i <= 0; i++) {
+//     console.log("Hello");
+// }
+// Answer: Hello
+
+
+// Part 5: Functions (44–50)
+// 44. What is a function in JavaScript?
+// function add(a, b) {
+//     return a + b;
+// }
+
+// console.log(add(10, 20));
+// Answer: 30
+
+
+
+// 45. What is the output?
+// function multiply(a, b) {
+//     return a * b;
+// }
+
+// console.log(multiply(5, 4));
+// Answer: 20
+
+// 46. What is the output?
+// function check(a) {
+//     if (a > 10) {
+//         return "Big";
+//     } else {
+//         return "Small";
+//     }
+// }
+
+// console.log(check(15));
+// Answer: Big
+
+// 47. What is the output?
+// function test() {
+//     console.log("Hello");
+// }
+
+// test();
+// Answer: Hello
+
+// 48. What is the output?
+// function add(a, b) {
+//     console.log(a + b);
+// }
+
+// let result = add(10, 20);
+
+// console.log(result);
+// Answer:
+// 30
+// undefined
+
+
+// 49. What is the output?
+// let a = 10;
+
+// function test() {
+//     let a = 20;
+//     console.log(a);
+// }
+
+// test();
+
+// console.log(a);
+// Answer:
+// 20
+// 10
+
+// 50. What is the output?
+function test(a = 10) {
+    return a;
+}
+
+console.log(test());
+console.log(test(50));
+// Answer:
+// 10
+// 50
+
+    </script>
+</body>
+</html>
